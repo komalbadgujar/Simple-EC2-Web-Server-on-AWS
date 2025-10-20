@@ -9,6 +9,7 @@ This project demonstrates how to set up and host a simple web server using **Ama
 The goal is to deploy a web server (Apache or Nginx) on an EC2 instance and make it accessible via the Internet.  
 This setup introduces the basics of AWS compute and networking services, including **EC2, VPC, Internet Gateway**, and **Security Groups**.
 
+![Alt Text](./img-2.png)
 ---
 
 ## 🧱 Architecture
